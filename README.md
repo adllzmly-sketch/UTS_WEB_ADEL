@@ -54,11 +54,13 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 ---
    
 👤 Author
+
 Adel Zamaya
 
 ---
 
 📌 Notes
+
 This project was created for learning purposes and academic assignments.
 
 ---
@@ -121,9 +123,11 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 ---
 
 👤 Pembuat
+
 Adel Zamalya
 
 ---
 
 📌 Catatan
+
 Project ini dibuat untuk pembelajaran dan tugas kuliah.
