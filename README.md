@@ -1,16 +1,16 @@
 ---
 
-💬 COMPLAINT MANAGEMENT SYSTEM 
+💬 **COMPLAINT MANAGEMENT SYSTEM** 
 
 ---
 
-📖 Description
+📖 **Description**
 
-This project is a web-based Complaint Management System built using PHP and MySQL. It allows users to submit complaints easily and enables admins to manage, process, and track complaint statuses efficiently.
+    This project is a web-based Complaint Management System built using PHP and MySQL. It allows users to submit complaints easily and enables admins to manage,      process, and track complaint statuses efficiently.
 
 ---
 
-🚀 Features
+🚀 **Features**
 - User Complaint Submission
 - Upload Evidence (Image/File)
 - Unique Complaint Code Generator
@@ -22,7 +22,7 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 
 ---
 
-🛠️ Technologies Used
+🛠️ **Technologies Used**
 - PHP (Native)
 - MySQL
 - Bootstrap 5
@@ -31,7 +31,7 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 
 ---
 
-📂 Project Structure
+📂 **Project Structure**
 - index.php` → Homepage
 - laporan.php` → Complaint submission page
 - cek_status.php` → Check complaint status
@@ -44,7 +44,7 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 
 ---
 
-⚙️ Installation
+⚙️ **Installation**
 1. Clone this repository:
    ```bash
    git clone https://github.com/username/nama-project.git
@@ -59,30 +59,30 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 
 ---
    
-👤 Author
+👤 **Author**
 
-Adel Zamalya
-
----
-
-📌 Notes
-
-This project was created for learning purposes and academic assignments.
+    Adel Zamalya
 
 ---
 
-💬 SISTEM PENGADUAN MASYARAKAT
+📌 **Notes**
+
+    This project was created for learning purposes and academic assignments.
 
 ---
 
-📖 Deskripsi
-
-Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat.  
-Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim laporan dan admin dalam mengelola pengaduan.
+💬 **SISTEM PENGADUAN MASYARAKAT**
 
 ---
 
-🚀 Fitur
+📖 **Deskripsi**
+
+    Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat.  
+    Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim laporan dan admin dalam mengelola pengaduan.
+
+---
+
+🚀 **Fitur**
 - Login Admin
 - Kirim Pengaduan
 - Upload Bukti (gambar)
@@ -94,7 +94,7 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 
 ---
 
-🛠️ Teknologi
+🛠️ **Teknologi**
 - PHP Native
 - MySQL
 - Bootstrap 5
@@ -103,7 +103,7 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 
 ---
 
-📂 Struktur Project
+📂 **Struktur Project**
 - index.php` → Homepage
 - laporan.php` → Complaint submission page
 - cek_status.php` → Check complaint status
@@ -116,7 +116,7 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 
 ---
 
-⚙️ Cara Install
+⚙️ **Cara Install**
 1. Download project
    ```bash
    git clone https://github.com/username/pengaduan.git
@@ -132,14 +132,14 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 
 ---
 
-👤 Pembuat
+👤 **Pembuat**
 
-Adel Zamalya
+    Adel Zamalya
 
 ---
 
-📌 Catatan
+📌 **Catatan**
 
-Project ini dibuat untuk pembelajaran dan tugas kuliah.
+    Project ini dibuat untuk pembelajaran dan tugas kuliah.
 
 ---
