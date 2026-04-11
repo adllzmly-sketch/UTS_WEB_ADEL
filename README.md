@@ -32,15 +32,15 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 ---
 
 📂 **Project Structure**
-- index.php` → Homepage
-- laporan.php` → Complaint submission page
-- cek_status.php` → Check complaint status
-- admin/dashboard.php` → Admin dashboard
-- admin/update_status.php` → Update complaint status
-- login.php` → Admin login page
-- proses_login.php` → Login process
-- koneksi.php` → Database connection
-- bukti/` → Uploaded files
+- index.php` → Homepag
+- laporan.php → Complaint submission page
+- cek_status.php → Check complaint status
+- admin/dashboard.php → Admin dashboard
+- admin/update_status.php → Update complaint status
+- login.php → Admin login page
+- proses_login.php → Login process
+- koneksi.php → Database connection
+- bukti/ → Uploaded files
 
 ---
 
@@ -103,15 +103,15 @@ Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat. Dib
 ---
 
 📂 **Struktur Project**
-- index.php` → Homepage
-- laporan.php` → Complaint submission page
-- cek_status.php` → Check complaint status
-- admin/dashboard.php` → Admin dashboard
-- admin/update_status.php` → Update complaint status
-- login.php` → Admin login page
-- proses_login.php` → Login process
-- koneksi.php` → Database connection
-- bukti/` → Uploaded files
+- index.php → Halaman utama
+- laporan.php → Halaman pengajuan pengaduan
+- cek_status.php → Halaman cek status pengaduan
+- admin/dashboard.php → Dashboard admin
+- admin/update_status.php → Update status pengaduan
+- login.php → Halaman login admin
+- proses_login.php → Proses login
+- koneksi.php → Koneksi database
+- bukti/ → Folder penyimpanan file upload
 
 ---
 
