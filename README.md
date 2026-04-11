@@ -15,15 +15,15 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 - Upload Evidence (Image/File)
 - Unique Complaint Code Generator
 - Complaint Status Tracking
-- Admin Dashboard
-- Complaint Filtering 
 - Login Authentication (Admin)
+- Admin Dashboard
+- Complaint Filtering (In Progress / Completed )
 - Notification Popup (Success & Error)
 
 ---
 
 🛠️ **Technologies Used**
-- PHP (Native)
+- PHP Native
 - MySQL
 - Bootstrap 5
 - JavaScript
@@ -67,7 +67,7 @@ Adel Zamalya
 
 📌 **Notes**
 
-This project was created for learning purposes and academic assignments.
+This project was created for learning academic purposes.
 
 ---
 
@@ -77,19 +77,19 @@ This project was created for learning purposes and academic assignments.
 
 📖 **Deskripsi**
 
-Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat. Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim laporan dan admin dalam mengelola pengaduan.
+Project ini merupakan sistem manajemen pengaduan berbasis web yang dibangun menggunakan PHP dan MySQL. Sistem ini memungkinkan pengguna untuk mengirimkan pengaduan dengan mudah serta membantu admin dalam mengelola, memproses, dan memantau status pengaduan secara efisien.
 
 ---
 
 🚀 **Fitur**
-- Login Admin
-- Kirim Pengaduan
-- Upload Bukti (gambar)
-- Kode Unik untuk cek laporan
+- Pengajuan Pengaduan oleh Pengguna
+- Upload Bukti (Gambar/File)
+- Generator Kode Unik Pengaduan
+- Pelacakan Status Pengaduan
+- Autentikasi Login Admin
 - Dashboard Admin
-- Konfirmasi / Update Status (Diproses / Selesai)
-- Filter Data Pengaduan
-- Notifikasi Popup (berhasil / gagal)
+- Filter Pengaduan (Diproses / Selesai)
+- Notifikasi Popup (Berhasil & Gagal)
 
 ---
 
@@ -98,7 +98,7 @@ Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat. Dib
 - MySQL
 - Bootstrap 5
 - JavaScript
-- Font Awesome
+- HTML & CSS
 
 ---
 
@@ -120,7 +120,7 @@ Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat. Dib
    ```bash
    git clone https://github.com/username/pengaduan.git
 
-2. Pindahkan ke folder `htdocs` (XAMPP)
+2. Pindahkan ke folder htdocs (XAMPP)
 
 3. Import database ke phpMyAdmin
 
