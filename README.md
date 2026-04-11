@@ -1,4 +1,6 @@
-💬 Complaint Management System
+💬 COMPLAINT MANAGEMENT SYSTEM 
+
+---
 
 📖 Description
 This project is a web-based Complaint Management System built using PHP and MySQL. It allows users to submit complaints easily and enables admins to manage, process, and track complaint statuses efficiently.
@@ -65,7 +67,9 @@ This project was created for learning purposes and academic assignments.
 
 ---
 
-💬 Sistem Pengaduan Warga
+💬 SISTEM PENGADUAN MASYARAKAT
+
+---
 
 📖 Deskripsi
 Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat.  
