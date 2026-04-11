@@ -32,7 +32,7 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 ---
 
 📂 **Project Structure**
-- index.php` → Homepag
+- index.php → Homepage
 - laporan.php → Complaint submission page
 - cek_status.php → Check complaint status
 - admin/dashboard.php → Admin dashboard
