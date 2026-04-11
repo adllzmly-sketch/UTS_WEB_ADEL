@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/26642753/README.md)
 💬 Complaint Management System
 
 📖 Description
@@ -51,14 +50,20 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 
 4. Run in browser:
    http://localhost/nama-project
+
+---
    
 👤 Author
 Adel Zamaya
 
+---
+
 📌 Notes
 This project was created for learning purposes and academic assignments.
 
-# 💬 Sistem Pengaduan Warga
+---
+
+💬 Sistem Pengaduan Warga
 
 📖 Deskripsi
 Project ini adalah aplikasi berbasis web untuk layanan pengaduan masyarakat.  
@@ -115,8 +120,9 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 
 ---
 
-## 👤 Pembuat
+👤 Pembuat
 Adel Zamalya
+
 ---
 
 📌 Catatan
