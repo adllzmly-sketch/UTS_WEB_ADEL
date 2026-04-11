@@ -1,3 +1,5 @@
+---
+
 💬 COMPLAINT MANAGEMENT SYSTEM 
 
 ---
@@ -14,7 +16,7 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 - Unique Complaint Code Generator
 - Complaint Status Tracking
 - Admin Dashboard
-- Complaint Filtering (Diproses / Selesai)
+- Complaint Filtering 
 - Login Authentication (Admin)
 - Notification Popup (Success & Error)
 
@@ -52,13 +54,14 @@ This project is a web-based Complaint Management System built using PHP and MySQ
 3. Import database to phpMyAdmin
 
 4. Run in browser:
+   ```bash
    http://localhost/nama-project
 
 ---
    
 👤 Author
 
-Adel Zamaya
+Adel Zamalya
 
 ---
 
@@ -115,14 +118,15 @@ Dibuat menggunakan PHP dan MySQL untuk memudahkan pengguna dalam mengirim lapora
 
 ⚙️ Cara Install
 1. Download project
+   ```bash
    git clone https://github.com/username/pengaduan.git
-
 
 2. Pindahkan ke folder `htdocs` (XAMPP)
 
 3. Import database ke phpMyAdmin
 
 4. Jalankan di browser:
+   ```bash
    http://localhost/pengaduan
 
 
